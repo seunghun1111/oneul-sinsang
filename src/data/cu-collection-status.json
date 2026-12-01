@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-30T02:52:48.893Z",
+  "checkedAt": "2026-12-01T10:06:21.192Z",
   "results": [
     {
       "brand": "CU",
       "status": "failed",
-      "newCount": 653,
+      "newCount": 695,
       "attempts": 1,
       "categories": [
         {
@@ -12,7 +12,7 @@
           "pages": 7,
           "requests": 7,
           "complete": true,
-          "newCount": 55
+          "newCount": 62
         },
         {
           "label": "즉석조리",
@@ -26,7 +26,7 @@
           "pages": 10,
           "requests": 10,
           "complete": false,
-          "newCount": 167,
+          "newCount": 185,
           "reason": "page_limit"
         },
         {
@@ -41,7 +41,7 @@
           "pages": 10,
           "requests": 10,
           "complete": false,
-          "newCount": 283,
+          "newCount": 295,
           "reason": "page_limit"
         },
         {
@@ -49,7 +49,7 @@
           "pages": 10,
           "requests": 10,
           "complete": false,
-          "newCount": 49,
+          "newCount": 53,
           "reason": "page_limit"
         },
         {
@@ -57,7 +57,7 @@
           "pages": 10,
           "requests": 10,
           "complete": false,
-          "newCount": 70,
+          "newCount": 71,
           "reason": "page_limit"
         }
       ],

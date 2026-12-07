@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-06T02:35:05.101Z",
+  "checkedAt": "2026-12-07T02:46:41.157Z",
   "results": [
     {
       "brand": "CU",
       "status": "failed",
-      "newCount": 695,
+      "newCount": 755,
       "attempts": 1,
       "categories": [
         {
@@ -12,7 +12,7 @@
           "pages": 7,
           "requests": 7,
           "complete": true,
-          "newCount": 62
+          "newCount": 77
         },
         {
           "label": "즉석조리",
@@ -26,7 +26,7 @@
           "pages": 10,
           "requests": 10,
           "complete": false,
-          "newCount": 185,
+          "newCount": 207,
           "reason": "page_limit"
         },
         {
@@ -34,14 +34,14 @@
           "pages": 6,
           "requests": 6,
           "complete": true,
-          "newCount": 25
+          "newCount": 26
         },
         {
           "label": "식품",
           "pages": 10,
           "requests": 10,
           "complete": false,
-          "newCount": 295,
+          "newCount": 316,
           "reason": "page_limit"
         },
         {
@@ -49,7 +49,7 @@
           "pages": 10,
           "requests": 10,
           "complete": false,
-          "newCount": 53,
+          "newCount": 54,
           "reason": "page_limit"
         },
         {

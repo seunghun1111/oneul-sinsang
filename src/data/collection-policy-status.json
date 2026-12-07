@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-06T02:38:05.745Z",
+  "checkedAt": "2026-12-07T02:49:53.490Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
-    "allowed": 44,
-    "failed": 11,
+    "allowed": 43,
+    "failed": 10,
     "blocked": 3,
-    "not_provided": 6
+    "not_provided": 8
   },
   "results": [
     {
@@ -406,9 +406,9 @@
       "brand": "풀무원",
       "url": "https://news.pulmuone.co.kr/pulmuone/newsroom/listDataroom.do",
       "method": "GET",
-      "status": "failed",
-      "reason": "정책 요청 시간 초과",
-      "failureKind": "timeout"
+      "status": "allowed",
+      "reason": "",
+      "policyHttpStatus": 200
     },
     {
       "brand": "피자헛",
@@ -435,16 +435,16 @@
     {
       "brand": "할리스",
       "url": "https://www.hollys.co.kr/menu/espresso.do",
-      "status": "allowed",
+      "status": "not_provided",
       "reason": "",
-      "policyHttpStatus": 200
+      "policyHttpStatus": 404
     },
     {
       "brand": "할리스",
       "url": "https://www.hollys.co.kr/menu/md.do",
-      "status": "allowed",
+      "status": "not_provided",
       "reason": "",
-      "policyHttpStatus": 200
+      "policyHttpStatus": 404
     },
     {
       "brand": "BBQ",

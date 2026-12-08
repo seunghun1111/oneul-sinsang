@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-07T02:46:41.157Z",
+  "checkedAt": "2026-12-08T07:13:48.725Z",
   "results": [
     {
       "brand": "CU",
       "status": "failed",
-      "newCount": 755,
+      "newCount": 751,
       "attempts": 1,
       "categories": [
         {
@@ -12,7 +12,7 @@
           "pages": 7,
           "requests": 7,
           "complete": true,
-          "newCount": 77
+          "newCount": 75
         },
         {
           "label": "즉석조리",
@@ -26,7 +26,7 @@
           "pages": 10,
           "requests": 10,
           "complete": false,
-          "newCount": 207,
+          "newCount": 205,
           "reason": "page_limit"
         },
         {

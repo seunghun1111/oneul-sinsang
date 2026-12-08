@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-07T02:49:53.490Z",
+  "checkedAt": "2026-12-08T07:16:28.835Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
-    "allowed": 43,
-    "failed": 10,
+    "allowed": 42,
+    "failed": 11,
     "blocked": 3,
     "not_provided": 8
   },
@@ -177,9 +177,9 @@
       "brand": "삼양식품",
       "url": "https://samyangfoods.com/kor/publicity/press/list.do?searchCateCd=035002&pageUnit=20",
       "method": "GET",
-      "status": "allowed",
-      "reason": "",
-      "policyHttpStatus": 200
+      "status": "failed",
+      "reason": "정책 HTTP 301",
+      "policyHttpStatus": 301
     },
     {
       "brand": "세븐일레븐",

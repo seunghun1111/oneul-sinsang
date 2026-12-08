@@ -1,11 +1,15 @@
 {
-  "checkedAt": "2026-12-07T02:48:13.208Z",
+  "checkedAt": "2026-12-08T07:15:13.285Z",
   "results": [
     {
       "brand": "배스킨라빈스",
-      "status": "success",
-      "newCount": 1,
-      "attempts": 1
+      "status": "failed",
+      "newCount": 0,
+      "attempts": 1,
+      "initialFailureCode": "unknown",
+      "failureDetail": {},
+      "failureCode": "unknown",
+      "failureSince": "2026-12-08T07:15:13.285Z"
     }
   ]
 }

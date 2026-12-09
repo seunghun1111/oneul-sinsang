@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-08T07:16:28.835Z",
+  "checkedAt": "2026-12-09T06:03:41.714Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
     "allowed": 42,
-    "failed": 11,
+    "failed": 12,
     "blocked": 3,
-    "not_provided": 8
+    "not_provided": 7
   },
   "results": [
     {
@@ -464,9 +464,9 @@
       "brand": "CU",
       "url": "https://cu.bgfretail.com/product/productAjax.do",
       "method": "POST",
-      "status": "not_provided",
-      "reason": "",
-      "policyHttpStatus": 404
+      "status": "failed",
+      "reason": "정책 요청 시간 초과",
+      "failureKind": "timeout"
     },
     {
       "brand": "KFC",

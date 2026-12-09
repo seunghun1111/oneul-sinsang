@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T07:16:29.046Z",
+  "generatedAt": "2026-12-09T06:03:41.923Z",
   "policyVersion": "2026-10-16-v2",
   "totals": {
-    "publish": 1216,
+    "publish": 1218,
     "observe": 42,
     "exclude": 452,
     "archive": 11,
@@ -787,29 +787,29 @@
       "action": "observe",
       "attempts": 0,
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "mcdonalds-860": {
       "brand": "맥도날드",
       "action": "observe",
       "attempts": 0,
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "burgerking-1100956": {
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "kyochon-41665": {
       "brand": "교촌치킨",
       "action": "observe",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "cu-28864": {
       "brand": "CU",
@@ -1215,13 +1215,13 @@
       "action": "observe",
       "attempts": 0,
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "binggrae-376": {
       "brand": "빙그레",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:52.427Z",
+      "observation": "2026-12-09T06:03:18.612Z",
       "reason": "상품명이 일치하는 최근 30일 공식 출시 발표로 자동 승인했습니다. 발표일은 출시일·판매 중 확인과 별개입니다"
     },
     "cu-28798": {
@@ -1859,35 +1859,35 @@
       "action": "observe",
       "attempts": 0,
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kfc-1135-둠트리플다운": {
       "brand": "KFC",
       "action": "observe",
       "attempts": 0,
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kfc-1135-둠너겟": {
       "brand": "KFC",
       "action": "observe",
       "attempts": 0,
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kfc-1135-둠프라이": {
       "brand": "KFC",
       "action": "observe",
       "attempts": 0,
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kfc-1135-둠에그타르트": {
       "brand": "KFC",
       "action": "observe",
       "attempts": 0,
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "cu-28723": {
       "brand": "CU",
@@ -1914,14 +1914,14 @@
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "burgerking-1100950": {
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "cu-28707": {
@@ -2726,84 +2726,84 @@
       "brand": "교촌치킨",
       "action": "observe",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kyochon-41639": {
       "brand": "교촌치킨",
       "action": "observe",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kyochon-41640": {
       "brand": "교촌치킨",
       "action": "observe",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kyochon-41641": {
       "brand": "교촌치킨",
       "action": "observe",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kyochon-41642": {
       "brand": "교촌치킨",
       "action": "observe",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kyochon-41310": {
       "brand": "교촌치킨",
       "action": "observe",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "kyochon-41626": {
       "brand": "교촌치킨",
       "action": "observe",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "bhc-142000": {
       "brand": "bhc",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:34.595Z",
+      "observation": "2026-12-09T06:03:01.317Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "bhc-143000": {
       "brand": "bhc",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:34.595Z",
+      "observation": "2026-12-09T06:03:01.317Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "bhc-140000": {
       "brand": "bhc",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:34.595Z",
+      "observation": "2026-12-09T06:03:01.317Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "bhc-141000": {
       "brand": "bhc",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:34.595Z",
+      "observation": "2026-12-09T06:03:01.317Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "mcdonalds-852": {
@@ -2816,14 +2816,14 @@
       "brand": "푸라닭",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:34.595Z",
+      "observation": "2026-12-09T06:03:01.317Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "puradak-249": {
       "brand": "푸라닭",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:34.595Z",
+      "observation": "2026-12-09T06:03:01.317Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "puradak-250": {
@@ -3383,7 +3383,7 @@
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "burgerking-1100831": {
@@ -3404,14 +3404,14 @@
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "burgerking-1100906": {
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "burgerking-1100832": {
@@ -3425,28 +3425,28 @@
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "burgerking-1115484": {
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "burgerking-1115485": {
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "nene-6144": {
       "brand": "네네치킨",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:34.595Z",
+      "observation": "2026-12-09T06:03:01.317Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "nene-6195": {
@@ -3544,7 +3544,7 @@
       "brand": "버거킹",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "cu-28504": {
@@ -4209,7 +4209,7 @@
       "brand": "도미노피자",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:14:51.548Z",
+      "observation": "2026-12-09T06:02:14.853Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "lotteria-rep_001018": {
@@ -9636,10 +9636,10 @@
     "samyang-1361": {
       "brand": "삼양식품",
       "action": "retry",
-      "attempts": 1,
-      "observation": "2026-12-08T07:15:49.241Z",
-      "reason": "30일 이전 공식 발표이며 현재 NEW 근거가 없어 비공개 기록으로 보관합니다. 수동 승인은 필요하지 않습니다",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "attempts": 2,
+      "observation": "2026-12-09T06:03:15.438Z",
+      "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다",
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "pulmuone-3921": {
       "brand": "풀무원",
@@ -9686,10 +9686,10 @@
     "samyang-1349": {
       "brand": "삼양식품",
       "action": "retry",
-      "attempts": 1,
-      "observation": "2026-12-08T07:15:49.241Z",
-      "reason": "30일 이전 공식 발표이며 현재 NEW 근거가 없어 비공개 기록으로 보관합니다. 수동 승인은 필요하지 않습니다",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "attempts": 2,
+      "observation": "2026-12-09T06:03:15.438Z",
+      "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다",
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "pizzahut-rppz2275": {
       "brand": "피자헛",
@@ -9701,423 +9701,437 @@
     "samyang-1337": {
       "brand": "삼양식품",
       "action": "retry",
-      "attempts": 1,
-      "observation": "2026-12-08T07:15:49.241Z",
-      "reason": "30일 이전 공식 발표이며 현재 NEW 근거가 없어 비공개 기록으로 보관합니다. 수동 승인은 필요하지 않습니다",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "attempts": 2,
+      "observation": "2026-12-09T06:03:15.438Z",
+      "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다",
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "samyang-1329": {
       "brand": "삼양식품",
       "action": "retry",
-      "attempts": 1,
-      "observation": "2026-12-08T07:15:49.241Z",
-      "reason": "30일 이전 공식 발표이며 현재 NEW 근거가 없어 비공개 기록으로 보관합니다. 수동 승인은 필요하지 않습니다",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "attempts": 2,
+      "observation": "2026-12-09T06:03:15.438Z",
+      "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다",
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
+    },
+    "coffee-paik-780b57ce0aaf": {
+      "brand": "빽다방",
+      "action": "publish",
+      "attempts": 0,
+      "observation": "2026-12-09T06:02:37.714Z",
+      "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
+    },
+    "coffee-paik-fe00f101cc0d": {
+      "brand": "빽다방",
+      "action": "publish",
+      "attempts": 0,
+      "observation": "2026-12-09T06:02:37.714Z",
+      "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-0959f239a8ef": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-cdbcd64d7582": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-60ccc74dadb0": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-e4bdd642bcd0": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-ad08d643b8cd": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-825492e9f5b5": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-44b90cbe4641": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-9a16a4eb9cd4": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-9cc01824b59b": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-54f9ca91c94a": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-9966de82eeb0": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-b2641eefcfa7": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-c18b6388a737": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-e0ecf510883a": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-3a8ed6314911": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-a7a8ed2d9931": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-cb01ba0a8bfc": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-3582048b91d0": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-f6c0d548190e": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-9d8bd090a8bf": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-860b0c0bd7a1": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-e1959a5cf162": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-9cdf645d1ee0": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-8f95d0030ea9": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-62e7b9428133": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-fe025d64f31b": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-26fb2780b183": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-35dafbb2570c": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-ediya-72c2089f15ef": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-e1f2a29e95ce": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-976245668050": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-8dc92bf84d02": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-88167305caa1": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-83cfbf8de5ef": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-1c1268aebc16": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-7e90a983d998": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-bfa4babd720c": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-5fa80769b0ce": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-8e643d4116d5": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-ediya-a433f9358dc3": {
       "brand": "이디야커피",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-e9975f99eee0": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-d41a031fb864": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-7eef4daa90ae": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-e3f15b5e2866": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-0c546d140139": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-aa33508da29d": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-3da2d9732fb0": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-08d41ed93567": {
       "brand": "빽다방",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-a5cbc99b2394": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-0c69d2150c53": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-d402876c39ef": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-8a14b801239e": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-e4b5f930991a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-973e569a46ec": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-2476475d5f12": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-b4dba6841e8f": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-807a05f6c349": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-eb8ef1d081e7": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-paik-0755cfe051c3": {
@@ -10131,28 +10145,28 @@
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-d4247bd650ff": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-75d0796b99f2": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-3d1e5357548c": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-116b0d2aba5d": {
@@ -10173,70 +10187,70 @@
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-1ccefd5f4a3b": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-56b395c03b23": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-68676f7b8277": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-8ea463a8102e": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-c137fa73b348": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-7ea7630d316e": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-f1a7d5483921": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-e03f377f9b70": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-55ca2508959e": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-paik-64011c0c68c5": {
@@ -10257,42 +10271,42 @@
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-a1a9be8b4f10": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-677e90959c24": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-fc1d0f44d485": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-d0562ca77929": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-133cf9d1f88a": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-paik-167dfd9f45d5": {
@@ -10341,63 +10355,63 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-219ccfd33870": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-d70e395ac88e": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-7d8566c9dab9": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-4c5feecec37a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-6348ab071e16": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-5071db67d4c0": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-b21b34e84a0f": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-8a1fcf4c1d21": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-62c22a3668ef": {
@@ -10474,7 +10488,7 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-ediya-02b0a21f3ca8": {
@@ -10495,280 +10509,280 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-f5358b30f7c6": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-e4bfa15f0ea5": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-2e2b6ea57da8": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-c78733ceb724": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-32e297cef8eb": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-210dadadb468": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-c1a753cda7a1": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-748e227d0747": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-aafc68f9bc61": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-8bca7421faf9": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-45f5b92a7ff9": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-f00025480759": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-788705d0428b": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-f4d798392296": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-3594e5087d53": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-fd490508ff80": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-045e881b957a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-1bd217cf7a74": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-550538d8523a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-ac864c1c4e77": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-144946a9967f": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-e7ddfb6eadaf": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-84b8d5268098": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-e0f7ba34a4c5": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-0ba11d48dcd7": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-cfdfb4a2f12a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-148814c83849": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-77123ef3f677": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-efe75d52eafb": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-8439b021c360": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-053fd854e7a2": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-d6dd15906a0a": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-901ba8d4a04d": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-b3d99922fdef": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-cb2dcaf722f2": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-22eafb09fce1": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-1e11f929f482": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-488bc7253d5d": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-0efd760ebd99": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-26966b29693c": {
@@ -10789,7 +10803,7 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-b3c8a68189df": {
@@ -10803,70 +10817,70 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-a684cab7b322": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-b76a63005a53": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-98a191370c10": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-153095dcf697": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-417a05d02d1e": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-d69d3c06f364": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-834065be969d": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-59da17699016": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-cc632f4a08fe": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-fc16b9c55284": {
@@ -10880,42 +10894,42 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-35221e5848f1": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-db148f91a728": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-3509a365215a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-a5ce5f93cf79": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-31ca9e66558d": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-7dd492b1df03": {
@@ -10936,21 +10950,21 @@
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-a620f0978b1c": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-b3854983fc0e": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-c8adc0c6fbd4": {
@@ -10971,7 +10985,7 @@
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-0bb44c056988": {
@@ -10992,77 +11006,77 @@
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-276a1b5b9848": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-e115408ac67b": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-af4398f7de51": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-hollys-8fff4b37f692": {
       "brand": "할리스",
       "action": "manual",
-      "attempts": 56,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "attempts": 57,
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "새 수집 결과에서 3회 연속 근거 확인 실패: 상품 승인 대신 수집 경로를 확인하세요"
     },
     "coffee-hollys-5ef5f9b269d5": {
       "brand": "할리스",
       "action": "manual",
-      "attempts": 56,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "attempts": 57,
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "새 수집 결과에서 3회 연속 근거 확인 실패: 상품 승인 대신 수집 경로를 확인하세요"
     },
     "coffee-starbucks-8b0bcca294ec": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-ef8262b9fb1a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-843346cc1985": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-63c209bd054a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-23d9bf562811": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-3091f2a07200": {
@@ -11071,7 +11085,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-5429e58cd232": {
       "brand": "스타벅스",
@@ -11079,7 +11093,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-paik-94923f032bb5": {
       "brand": "빽다방",
@@ -11288,329 +11302,329 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-819181025d97": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-8715d931ccc4": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-22d5191ac501": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-d664a1bee098": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-52faaf48cb70": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-eef21cad1d74": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-5557efe04e95": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-6013b5bce281": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-63b650cf49b4": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-506663e0fade": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-f1c15a83eedd": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-ee9b35c8a4df": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-349b2386e534": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-98d2f9395fd6": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-714d30cddc54": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-06f5bb4d00d3": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-82e210ca7566": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-330372da100d": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-b803c52c9293": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-5f6379148edf": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-b20be4526f32": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-58e0f587322a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-74ed65949c81": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-2f0b1f16b5b3": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-843be235de54": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-c456581c1787": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-c31a4570f4c3": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-04e243940b34": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-ee2ac0c38252": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-0078a8ae3a01": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-a25fe9574f0b": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-0e38dbd89e48": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-90cc7e35325c": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-050a746c1347": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-4e1f7e72804c": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-21c3850f2333": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-d69b4bfb2aa5": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-d1710ef1594a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-bf1e4f0f20ef": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-f86f48accfb6": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-6e8f498b576a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-14c7e0934520": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-b19430489b7c": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-4b4bbf95b82f": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-a5cb8243327a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-74cdf04f30b3": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-88fbedcdae92": {
@@ -11631,21 +11645,21 @@
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-347fc9d6d187": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-8246e55645c4": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-c99577230d7b": {
@@ -11673,49 +11687,49 @@
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-bad4be40546b": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-95948c614087": {
       "brand": "스타벅스",
       "action": "publish",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "공식 상품별 NEW 표시 확인으로 자동 승인했습니다. 출시일·매장 재고는 별도입니다"
     },
     "coffee-starbucks-1e7eded43242": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-1d1cab600628": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-f220f8036e8c": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-dd7f58a3ddcf": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-753edfe8b41c": {
@@ -11729,28 +11743,28 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-788916cba279": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-0be7b4c9dde1": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-5c9b358c6ad0": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-54c546bdfd56": {
@@ -11759,7 +11773,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-12fbb6b1bf23": {
       "brand": "스타벅스",
@@ -11767,7 +11781,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-0f6d042537e1": {
       "brand": "스타벅스",
@@ -11775,20 +11789,20 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-eff14076ef97": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-85e27f2a0938": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-59cec3390a70": {
@@ -11797,13 +11811,13 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-37e8cd08760e": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-3575c4106722": {
@@ -11812,7 +11826,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-c52bc3f2a583": {
       "brand": "스타벅스",
@@ -11820,7 +11834,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-1367ba4757b3": {
       "brand": "스타벅스",
@@ -11828,7 +11842,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-f5e5ac07c29b": {
       "brand": "스타벅스",
@@ -11836,20 +11850,20 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-7dad8c211972": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-c7878cf4ed77": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-1c6e6eff6709": {
@@ -11858,27 +11872,27 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-45b4108a536f": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-2f53e1a4d378": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-e4514c88f1ee": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-36306cf2b9dc": {
@@ -11887,7 +11901,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-304a685e4215": {
       "brand": "스타벅스",
@@ -11895,7 +11909,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-dd5c451ca1c7": {
       "brand": "스타벅스",
@@ -11903,7 +11917,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-a7d5053cc31d": {
       "brand": "스타벅스",
@@ -11911,7 +11925,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-a24a74278ad4": {
       "brand": "스타벅스",
@@ -11919,7 +11933,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-2aa636618ca0": {
       "brand": "스타벅스",
@@ -11927,7 +11941,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-4866aacb3c29": {
       "brand": "스타벅스",
@@ -11935,7 +11949,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-7e4eb1882c9b": {
       "brand": "스타벅스",
@@ -11943,7 +11957,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-890fe5effd97": {
       "brand": "스타벅스",
@@ -11951,7 +11965,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-57fd3a9cb075": {
       "brand": "스타벅스",
@@ -11959,7 +11973,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-353366e26e6a": {
       "brand": "스타벅스",
@@ -11967,7 +11981,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-5a7411122a45": {
       "brand": "스타벅스",
@@ -11980,14 +11994,14 @@
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-661ecaf66ac4": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-9858874a41df": {
@@ -11996,34 +12010,34 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-3d6a29fe96ce": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-44a81d574b2a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-b2d30adf49a8": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-d973bbf629bc": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-e19d2d3ebb0e": {
@@ -12032,7 +12046,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-d9d2556f7670": {
       "brand": "스타벅스",
@@ -12040,7 +12054,7 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-083525f46210": {
       "brand": "스타벅스",
@@ -12048,90 +12062,90 @@
       "attempts": 0,
       "observation": "2026-10-16T00:11:51.419Z",
       "reason": "공식 상세 페이지 응답에 상품별 NEW 근거가 없어 확인 보류입니다. 동적 상품 데이터 또는 실제 화면 확인이 필요합니다 · 비공개 관찰 중 (수동 승인 불필요)",
-      "nextCheckAt": "2026-12-09T07:16:29.046Z"
+      "nextCheckAt": "2026-12-10T06:03:41.923Z"
     },
     "coffee-starbucks-3e919e8bb928": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-c606453f6a12": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-3ea29493fb8d": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-e1f62056205a": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-1d6c42663fc9": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-27f9ca148701": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-8fafe0538c38": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-30955b5964e0": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-cfb1f0461576": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-1e7e8b15bc70": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-881695bf8cb8": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-starbucks-7b793a551619": {
       "brand": "스타벅스",
       "action": "exclude",
       "attempts": 0,
-      "observation": "2026-12-08T07:15:14.250Z",
+      "observation": "2026-12-09T06:02:37.714Z",
       "reason": "개별 NEW 또는 공식 신제품 발표 근거가 없습니다 · 공식 NEW 표시 종료 (판매 종료를 의미하지 않습니다)"
     },
     "coffee-paik-07239301071e": {

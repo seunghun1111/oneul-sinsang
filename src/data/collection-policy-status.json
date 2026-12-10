@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-09T06:03:41.714Z",
+  "checkedAt": "2026-12-10T09:57:31.898Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
     "allowed": 42,
-    "failed": 12,
+    "failed": 14,
     "blocked": 3,
-    "not_provided": 7
+    "not_provided": 5
   },
   "results": [
     {
@@ -435,16 +435,16 @@
     {
       "brand": "할리스",
       "url": "https://www.hollys.co.kr/menu/espresso.do",
-      "status": "not_provided",
-      "reason": "",
-      "policyHttpStatus": 404
+      "status": "failed",
+      "reason": "정책 요청 시간 초과",
+      "failureKind": "timeout"
     },
     {
       "brand": "할리스",
       "url": "https://www.hollys.co.kr/menu/md.do",
-      "status": "not_provided",
-      "reason": "",
-      "policyHttpStatus": 404
+      "status": "failed",
+      "reason": "정책 요청 시간 초과",
+      "failureKind": "timeout"
     },
     {
       "brand": "BBQ",

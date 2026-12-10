@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T06:03:23.887Z",
+  "generatedAt": "2026-12-10T09:57:03.652Z",
   "rows": [
     {
       "id": "cu:CU",
@@ -8,9 +8,9 @@
       "groupLabel": "편의점 · CU",
       "brand": "CU",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:00:25.425Z",
+      "checkedAt": "2026-12-10T09:53:30.510Z",
       "lastSuccessfulAt": "2026-10-20T00:31:30.666Z",
-      "lastFailedAt": "2026-12-09T06:00:25.425Z",
+      "lastFailedAt": "2026-12-10T09:53:30.510Z",
       "newCount": 0,
       "reason": "7개 카테고리의 제외 판정을 보류했습니다. 정상 확인된 NEW는 반영하고 미관찰 기존 상품은 유지합니다.",
       "diagnostics": {
@@ -81,9 +81,9 @@
       "groupLabel": "편의점 · 세븐·이마트24",
       "brand": "세븐일레븐",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:01:53.113Z",
+      "checkedAt": "2026-12-10T09:54:58.204Z",
       "lastSuccessfulAt": "2026-10-17T04:49:07.404Z",
-      "lastFailedAt": "2026-12-09T06:01:53.113Z",
+      "lastFailedAt": "2026-12-10T09:54:58.204Z",
       "newCount": 0,
       "reason": "요청 시간 초과. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -104,8 +104,8 @@
       "groupLabel": "편의점 · 세븐·이마트24",
       "brand": "이마트24",
       "status": "success",
-      "checkedAt": "2026-12-09T06:01:53.113Z",
-      "lastSuccessfulAt": "2026-12-09T06:01:53.113Z",
+      "checkedAt": "2026-12-10T09:54:58.204Z",
+      "lastSuccessfulAt": "2026-12-10T09:54:58.204Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -118,8 +118,8 @@
       "groupLabel": "외식",
       "brand": "롯데리아",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
-      "lastFailedAt": "2026-12-09T06:02:14.853Z",
+      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "lastFailedAt": "2026-12-10T09:55:19.976Z",
       "newCount": 0,
       "reason": "robots 명시적 제한. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -135,8 +135,8 @@
       "groupLabel": "외식",
       "brand": "맥도날드",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:14.853Z",
+      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:19.976Z",
       "lastFailedAt": "2026-11-25T04:30:27.120Z",
       "newCount": 2,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
@@ -150,8 +150,8 @@
       "groupLabel": "외식",
       "brand": "버거킹",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:14.853Z",
+      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:19.976Z",
       "newCount": 10,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -164,8 +164,8 @@
       "groupLabel": "외식",
       "brand": "맘스터치",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
-      "lastFailedAt": "2026-12-09T06:02:14.853Z",
+      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "lastFailedAt": "2026-12-10T09:55:19.976Z",
       "newCount": 0,
       "reason": "요청 시간 초과. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -186,8 +186,8 @@
       "groupLabel": "외식",
       "brand": "도미노피자",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:14.853Z",
+      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:19.976Z",
       "newCount": 1,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -200,9 +200,9 @@
       "groupLabel": "외식",
       "brand": "피자헛",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
+      "checkedAt": "2026-12-10T09:55:19.976Z",
       "lastSuccessfulAt": "2026-10-21T00:02:53.890Z",
-      "lastFailedAt": "2026-12-09T06:02:14.853Z",
+      "lastFailedAt": "2026-12-10T09:55:19.976Z",
       "newCount": 0,
       "reason": "기존 NEW가 갑자기 0건입니다. 기존 상품을 유지하며 공식 목록·수집 구조 확인이 필요합니다.",
       "diagnostics": {
@@ -215,9 +215,9 @@
       "groupLabel": "외식",
       "brand": "굽네",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
+      "checkedAt": "2026-12-10T09:55:19.976Z",
       "lastSuccessfulAt": "2026-11-29T02:30:31.994Z",
-      "lastFailedAt": "2026-12-09T06:02:14.853Z",
+      "lastFailedAt": "2026-12-10T09:55:19.976Z",
       "newCount": 0,
       "reason": "기존 NEW가 갑자기 0건입니다. 기존 상품을 유지하며 공식 목록·수집 구조 확인이 필요합니다.",
       "diagnostics": {
@@ -230,8 +230,8 @@
       "groupLabel": "외식",
       "brand": "교촌치킨",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:14.853Z",
+      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:19.976Z",
       "newCount": 8,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -244,9 +244,9 @@
       "groupLabel": "외식",
       "brand": "KFC",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:14.853Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:14.853Z",
-      "newCount": 6,
+      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:19.976Z",
+      "newCount": 1,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
         "attempts": 1
@@ -257,17 +257,14 @@
       "group": "icecream",
       "groupLabel": "아이스크림",
       "brand": "배스킨라빈스",
-      "status": "failed",
-      "checkedAt": "2026-12-09T06:02:36.581Z",
-      "lastSuccessfulAt": "2026-12-07T02:48:13.208Z",
+      "status": "success",
+      "checkedAt": "2026-12-10T09:55:41.731Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:41.731Z",
       "lastFailedAt": "2026-12-09T06:02:36.581Z",
-      "newCount": 0,
-      "reason": "상세 원인 미확인. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
+      "newCount": 1,
+      "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
-        "attempts": 1,
-        "initialCodes": [
-          "unknown"
-        ]
+        "attempts": 1
       }
     },
     {
@@ -276,9 +273,9 @@
       "groupLabel": "카페",
       "brand": "스타벅스",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
-      "newCount": 72,
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
+      "newCount": 61,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
         "attempts": 1
@@ -290,8 +287,8 @@
       "groupLabel": "카페",
       "brand": "투썸플레이스",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "DNS 조회 실패. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -312,8 +309,8 @@
       "groupLabel": "카페",
       "brand": "이디야커피",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 12,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -326,8 +323,8 @@
       "groupLabel": "카페",
       "brand": "메가MGC커피",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -340,9 +337,9 @@
       "groupLabel": "카페",
       "brand": "컴포즈커피",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
       "lastSuccessfulAt": "2026-10-17T05:22:01.864Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "공식 경로 HTTP 오류. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -364,8 +361,8 @@
       "groupLabel": "카페",
       "brand": "빽다방",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 13,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -378,8 +375,8 @@
       "groupLabel": "카페",
       "brand": "우지커피",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -392,8 +389,8 @@
       "groupLabel": "카페",
       "brand": "텐퍼센트커피",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "lastFailedAt": "2026-11-18T03:05:34.373Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
@@ -407,9 +404,9 @@
       "groupLabel": "카페",
       "brand": "바나프레소",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
       "lastSuccessfulAt": "2026-10-22T00:07:58.808Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "공식 경로 HTTP 오류. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -431,9 +428,9 @@
       "groupLabel": "카페",
       "brand": "더벤티",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
       "lastSuccessfulAt": "2026-10-17T05:22:01.864Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "robots 정책 확인 실패. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -455,8 +452,8 @@
       "groupLabel": "카페",
       "brand": "매머드커피",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -469,8 +466,8 @@
       "groupLabel": "카페",
       "brand": "아티제",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "robots 정책 확인 실패. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -503,15 +500,24 @@
       "group": "coffee",
       "groupLabel": "카페",
       "brand": "할리스",
-      "status": "partial",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "status": "failed",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
-      "reason": "기존 NEW가 갑자기 0건입니다. 기존 상품을 유지하며 공식 목록·수집 구조 확인이 필요합니다.",
+      "reason": "요청 시간 초과 · robots 명시적 제한. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
         "attempts": 1,
         "initialCodes": [
+          "timeout",
           "policy_blocked"
+        ],
+        "failures": [
+          {
+            "stage": "robots_request"
+          },
+          {
+            "stage": "robots_request"
+          }
         ]
       }
     },
@@ -521,8 +527,8 @@
       "groupLabel": "카페",
       "brand": "커피빈코리아",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -535,8 +541,8 @@
       "groupLabel": "카페",
       "brand": "폴 바셋",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -549,8 +555,8 @@
       "groupLabel": "카페",
       "brand": "파스쿠찌",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "TLS 인증서 검증 실패. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -571,8 +577,8 @@
       "groupLabel": "카페",
       "brand": "엔제리너스",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "robots 명시적 제한. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -588,8 +594,8 @@
       "groupLabel": "카페",
       "brand": "탐앤탐스",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "TLS 인증서 검증 실패. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -610,8 +616,8 @@
       "groupLabel": "카페",
       "brand": "커피베이",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastFailedAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastFailedAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "상품 구조 확인 실패. 수집에 실패했습니다. 기존 상품은 유지됩니다.",
       "diagnostics": {
@@ -627,8 +633,8 @@
       "groupLabel": "카페",
       "brand": "공차",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "lastFailedAt": "2026-11-26T03:44:36.842Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
@@ -642,8 +648,8 @@
       "groupLabel": "카페",
       "brand": "블루보틀",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -656,8 +662,8 @@
       "groupLabel": "카페",
       "brand": "테라로사",
       "status": "success",
-      "checkedAt": "2026-12-09T06:02:37.714Z",
-      "lastSuccessfulAt": "2026-12-09T06:02:37.714Z",
+      "checkedAt": "2026-12-10T09:55:44.269Z",
+      "lastSuccessfulAt": "2026-12-10T09:55:44.269Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)",
       "diagnostics": {
@@ -670,8 +676,8 @@
       "groupLabel": "추가 치킨·아이스크림",
       "brand": "bhc",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:01.317Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:01.317Z",
+      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:16.459Z",
       "newCount": 4,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -681,8 +687,8 @@
       "groupLabel": "추가 치킨·아이스크림",
       "brand": "푸라닭",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:01.317Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:01.317Z",
+      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:16.459Z",
       "newCount": 2,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -692,8 +698,8 @@
       "groupLabel": "추가 치킨·아이스크림",
       "brand": "네네치킨",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:01.317Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:01.317Z",
+      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:16.459Z",
       "newCount": 1,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -703,8 +709,8 @@
       "groupLabel": "추가 치킨·아이스크림",
       "brand": "BBQ",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:01.317Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:01.317Z",
+      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:16.459Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -714,8 +720,8 @@
       "groupLabel": "추가 치킨·아이스크림",
       "brand": "하겐다즈",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:01.317Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:01.317Z",
+      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:16.459Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -725,9 +731,9 @@
       "groupLabel": "추가 치킨·아이스크림",
       "brand": "나뚜루",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:03:01.317Z",
+      "checkedAt": "2026-12-10T09:56:16.459Z",
       "lastSuccessfulAt": "2026-12-07T02:48:42.765Z",
-      "lastFailedAt": "2026-12-09T06:03:01.317Z",
+      "lastFailedAt": "2026-12-10T09:56:16.459Z",
       "newCount": 0,
       "reason": "수집에 실패했습니다. 기존 상품은 유지됩니다."
     },
@@ -737,9 +743,9 @@
       "groupLabel": "추가 치킨·아이스크림",
       "brand": "롯데웰푸드",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:03:01.317Z",
+      "checkedAt": "2026-12-10T09:56:16.459Z",
       "lastSuccessfulAt": "2026-12-07T02:48:42.765Z",
-      "lastFailedAt": "2026-12-09T06:03:01.317Z",
+      "lastFailedAt": "2026-12-10T09:56:16.459Z",
       "newCount": 0,
       "reason": "수집에 실패했습니다. 기존 상품은 유지됩니다."
     },
@@ -749,8 +755,8 @@
       "groupLabel": "식품 공식 발표",
       "brand": "빙그레",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:15.438Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:15.438Z",
+      "checkedAt": "2026-12-10T09:56:33.707Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:33.707Z",
       "newCount": 1,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -760,8 +766,8 @@
       "groupLabel": "식품 공식 발표",
       "brand": "매일유업",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:15.438Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:15.438Z",
+      "checkedAt": "2026-12-10T09:56:33.707Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:33.707Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -771,8 +777,8 @@
       "groupLabel": "식품 공식 발표",
       "brand": "오리온",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:15.438Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:15.438Z",
+      "checkedAt": "2026-12-10T09:56:33.707Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:33.707Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -782,8 +788,8 @@
       "groupLabel": "식품 공식 발표",
       "brand": "풀무원",
       "status": "success",
-      "checkedAt": "2026-12-09T06:03:15.438Z",
-      "lastSuccessfulAt": "2026-12-09T06:03:15.438Z",
+      "checkedAt": "2026-12-10T09:56:33.707Z",
+      "lastSuccessfulAt": "2026-12-10T09:56:33.707Z",
       "newCount": 0,
       "reason": "정상 확인 (NEW 0건도 정상 결과일 수 있습니다)"
     },
@@ -793,9 +799,9 @@
       "groupLabel": "식품 공식 발표",
       "brand": "삼양식품",
       "status": "failed",
-      "checkedAt": "2026-12-09T06:03:15.438Z",
+      "checkedAt": "2026-12-10T09:56:33.707Z",
       "lastSuccessfulAt": "2026-12-07T02:49:01.346Z",
-      "lastFailedAt": "2026-12-09T06:03:15.438Z",
+      "lastFailedAt": "2026-12-10T09:56:33.707Z",
       "newCount": 0,
       "reason": "수집에 실패했습니다. 기존 상품은 유지됩니다."
     }
@@ -869,8 +875,8 @@
     },
     {
       "brand": "스타벅스",
-      "officialProducts": 106,
-      "withImage": 80,
+      "officialProducts": 95,
+      "withImage": 69,
       "missingImage": 26
     },
     {
@@ -911,8 +917,8 @@
     },
     {
       "brand": "KFC",
-      "officialProducts": 6,
-      "withImage": 6,
+      "officialProducts": 1,
+      "withImage": 1,
       "missingImage": 0
     }
   ]

@@ -1,5 +1,98 @@
 [
   {
+    "id": "dominos-rpz426sl",
+    "brand": "도미노피자",
+    "name": "라구 스테이크",
+    "normalizedName": "라구스테이크",
+    "category": "pizza",
+    "subCategory": "피자",
+    "productType": "new",
+    "newStatus": "active",
+    "reviewEvidence": {
+      "sourceUrl": "https://web.dominos.co.kr/goods/detail?dsp_ctgr=C0101&code_01=RPZ426SL",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
+      "robots": "not_provided",
+      "explicitNew": true
+    },
+    "currency": "KRW",
+    "retailer": "도미노피자",
+    "sourceUrl": "https://web.dominos.co.kr/goods/detail?dsp_ctgr=C0101&code_01=RPZ426SL",
+    "sourceType": "official_site",
+    "releaseDate": "2026-12-11",
+    "firstDetectedAt": "2026-12-11T11:04:39.575Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
+    "description": "도미노피자 공식 피자 메뉴의 NEW 배지에서 확인된 상품",
+    "availabilityStatus": "on_sale",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
+    "isActive": true,
+    "createdAt": "2026-12-11T11:04:39.575Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
+    "imageUrl": "https://cdn.dominos.co.kr/admin/upload/goods/20261207_6tq7eWB4.jpg",
+    "detectionKind": "newly_detected"
+  },
+  {
+    "id": "dominos-rpz428sl",
+    "brand": "도미노피자",
+    "name": "라구 스테이크+포테이토",
+    "normalizedName": "라구스테이크포테이토",
+    "category": "pizza",
+    "subCategory": "피자",
+    "productType": "new",
+    "newStatus": "active",
+    "reviewEvidence": {
+      "sourceUrl": "https://web.dominos.co.kr/goods/detail?dsp_ctgr=C0101&code_01=RPZ428SL",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
+      "robots": "not_provided",
+      "explicitNew": true
+    },
+    "currency": "KRW",
+    "retailer": "도미노피자",
+    "sourceUrl": "https://web.dominos.co.kr/goods/detail?dsp_ctgr=C0101&code_01=RPZ428SL",
+    "sourceType": "official_site",
+    "releaseDate": "2026-12-11",
+    "firstDetectedAt": "2026-12-11T11:04:39.575Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
+    "description": "도미노피자 공식 피자 메뉴의 NEW 배지에서 확인된 상품",
+    "availabilityStatus": "on_sale",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
+    "isActive": true,
+    "createdAt": "2026-12-11T11:04:39.575Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
+    "imageUrl": "https://cdn.dominos.co.kr/admin/upload/goods/20261207_6vywIYxN.jpg",
+    "detectionKind": "newly_detected"
+  },
+  {
+    "id": "dominos-rpz430sl",
+    "brand": "도미노피자",
+    "name": "라구 스테이크+블랙타이거 슈림프",
+    "normalizedName": "라구스테이크블랙타이거슈림프",
+    "category": "pizza",
+    "subCategory": "피자",
+    "productType": "new",
+    "newStatus": "active",
+    "reviewEvidence": {
+      "sourceUrl": "https://web.dominos.co.kr/goods/detail?dsp_ctgr=C0101&code_01=RPZ430SL",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
+      "robots": "not_provided",
+      "explicitNew": true
+    },
+    "currency": "KRW",
+    "retailer": "도미노피자",
+    "sourceUrl": "https://web.dominos.co.kr/goods/detail?dsp_ctgr=C0101&code_01=RPZ430SL",
+    "sourceType": "official_site",
+    "releaseDate": "2026-12-11",
+    "firstDetectedAt": "2026-12-11T11:04:39.575Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
+    "description": "도미노피자 공식 피자 메뉴의 NEW 배지에서 확인된 상품",
+    "availabilityStatus": "on_sale",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
+    "isActive": true,
+    "createdAt": "2026-12-11T11:04:39.575Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
+    "imageUrl": "https://cdn.dominos.co.kr/admin/upload/goods/20261207_jig1hpLx.jpg",
+    "detectionKind": "newly_detected"
+  },
+  {
     "id": "cu-28968",
     "brand": "CU",
     "name": "도)핫허니닭강정",
@@ -3535,13 +3628,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-11-26",
     "firstDetectedAt": "2026-11-26T03:44:12.961Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "맥도날드 공식 추천 신메뉴 중 최근 30일 내 등록되고 현재 판매 중인 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-11-26T03:44:12.961Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/11/Corp_PC_VIEW_772x530_26%ED%8A%B8%EB%9F%AC%ED%94%8C%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0_EVM.png"
   },
   {
@@ -3560,13 +3653,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-11-26",
     "firstDetectedAt": "2026-11-26T03:44:12.961Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "맥도날드 공식 추천 신메뉴 중 최근 30일 내 등록되고 현재 판매 중인 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-11-26T03:44:12.961Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/11/Corp_PC_VIEW_772x530_26%ED%95%AB%ED%8A%B8%EB%9F%AC%ED%94%8C%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0_EVM.png"
   },
   {
@@ -3581,7 +3674,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1100956",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -3591,13 +3684,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-11-25",
     "firstDetectedAt": "2026-11-25T04:30:27.120Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-11-25T04:30:27.120Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/11/12/a145fc6f-0069-4d8c-9ef3-92c903ae7fd1.png"
   },
   {
@@ -3612,7 +3705,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.kyochon.com/menu/chicken.asp?code=21",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": false
     },
@@ -3622,13 +3715,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-11-24",
     "firstDetectedAt": "2026-11-24T05:27:48.901Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-11-24T05:27:48.901Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/menu.png"
   },
   {
@@ -5471,13 +5564,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-11-24",
     "firstDetectedAt": "2026-11-24T05:27:48.901Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "KFC 공식 신제품 행사에서 최근 30일 내 출시되고 현재 판매 중으로 확인된 메뉴",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-11-24T05:27:48.901Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kfckorea.com/nas/event/2026/11/18/pMq4x9tR3MuH.png"
   },
   {
@@ -5491,7 +5584,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.bing.co.kr/news/news_announced_view?anno_idx=376",
-      "checkedAt": "2026-12-10T09:56:38.057Z",
+      "checkedAt": "2026-12-11T11:05:51.194Z",
       "robots": "not_provided",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "더:단백 드링크 밤라떼",
@@ -5503,13 +5596,13 @@
     "sourceType": "press_release",
     "releaseDate": "2026-11-18",
     "firstDetectedAt": "2026-11-18T03:06:22.951Z",
-    "lastCheckedAt": "2026-12-10T09:56:33.707Z",
+    "lastCheckedAt": "2026-12-11T11:05:47.651Z",
     "description": "빙그레 공식 발표에서 확인된 더:단백 드링크 밤라떼 신상품",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:56:33.707Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:47.651Z",
     "isActive": true,
     "createdAt": "2026-11-18T03:06:22.951Z",
-    "updatedAt": "2026-12-10T09:56:33.707Z"
+    "updatedAt": "2026-12-11T11:05:47.651Z"
   },
   {
     "id": "cu-28798",
@@ -7233,10 +7326,10 @@
     "lastCheckedAt": "2026-11-19T02:46:13.644Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-11-11T01:25:16.049Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400_X_400]_%ED%99%8D%EA%B3%A0%EC%B6%94%EB%A7%88%EC%9A%94_%EC%BF%BC%ED%84%B0%EB%A0%88%EA%B7%B8.png"
   },
   {
@@ -7264,10 +7357,10 @@
     "lastCheckedAt": "2026-11-19T02:46:13.644Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-11-11T01:25:16.049Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400_X_400]_%EA%B3%A0%EC%B6%94%EB%A7%88%EC%9A%94_%EC%BF%BC%ED%84%B0%EB%A0%88%EA%B7%B8.png"
   },
   {
@@ -7295,10 +7388,10 @@
     "lastCheckedAt": "2026-11-19T02:46:13.644Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-11-11T01:25:16.049Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400_X_400]_%EB%B8%94%EB%9E%99%EC%95%8C%EB%A6%AC%EC%98%A4_%EC%BF%BC%ED%84%B0%EB%A0%88%EA%B7%B8.png"
   },
   {
@@ -8409,10 +8502,10 @@
     "lastCheckedAt": "2026-12-09T06:02:14.853Z",
     "description": "KFC 공식 신제품 행사에서 최근 30일 내 출시되고 현재 판매 중으로 확인된 메뉴",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-11-11T01:24:24.129Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kfckorea.com/nas/event/2026/11/04/FEg1AFCdSdFV.png"
   },
   {
@@ -8434,10 +8527,10 @@
     "lastCheckedAt": "2026-12-09T06:02:14.853Z",
     "description": "KFC 공식 신제품 행사에서 최근 30일 내 출시되고 현재 판매 중으로 확인된 메뉴",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-11-11T01:24:24.129Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kfckorea.com/nas/event/2026/11/04/FEg1AFCdSdFV.png"
   },
   {
@@ -8459,10 +8552,10 @@
     "lastCheckedAt": "2026-12-09T06:02:14.853Z",
     "description": "KFC 공식 신제품 행사에서 최근 30일 내 출시되고 현재 판매 중으로 확인된 메뉴",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-11-11T01:24:24.129Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kfckorea.com/nas/event/2026/11/04/FEg1AFCdSdFV.png"
   },
   {
@@ -8484,10 +8577,10 @@
     "lastCheckedAt": "2026-12-09T06:02:14.853Z",
     "description": "KFC 공식 신제품 행사에서 최근 30일 내 출시되고 현재 판매 중으로 확인된 메뉴",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-11-11T01:24:24.129Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kfckorea.com/nas/event/2026/11/04/FEg1AFCdSdFV.png"
   },
   {
@@ -8509,10 +8602,10 @@
     "lastCheckedAt": "2026-12-09T06:02:14.853Z",
     "description": "KFC 공식 신제품 행사에서 최근 30일 내 출시되고 현재 판매 중으로 확인된 메뉴",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-11-11T01:24:24.129Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kfckorea.com/nas/event/2026/11/04/FEg1AFCdSdFV.png"
   },
   {
@@ -8623,7 +8716,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1100949",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -8633,13 +8726,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-11-04",
     "firstDetectedAt": "2026-11-04T01:36:00.471Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-11-04T01:36:00.471Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/10/29/b0cfe423-69ab-4463-8e19-b85d7b27ed5f.png"
   },
   {
@@ -8654,7 +8747,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1100950",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -8664,13 +8757,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-11-04",
     "firstDetectedAt": "2026-11-04T01:36:00.471Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-11-04T01:36:00.471Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/10/29/eeef974b-2fcf-4e8a-b1c0-7d2ead12d431.png"
   },
   {
@@ -12336,7 +12429,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.kyochon.com/menu/chicken.asp?code=21",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": false
     },
@@ -12346,13 +12439,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-23",
     "firstDetectedAt": "2026-10-23T00:06:02.455Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-23T00:06:02.455Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Honey%20Wing%20Combo.png"
   },
   {
@@ -12367,7 +12460,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.kyochon.com/menu/chicken.asp?code=21",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": false
     },
@@ -12377,13 +12470,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-23",
     "firstDetectedAt": "2026-10-23T00:06:02.455Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-23T00:06:02.455Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Honey%20Corn%20Wing%20Combo.png"
   },
   {
@@ -12398,7 +12491,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.kyochon.com/menu/chicken.asp?code=21",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": false
     },
@@ -12408,13 +12501,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-23",
     "firstDetectedAt": "2026-10-23T00:06:02.455Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-23T00:06:02.455Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Honey%20Corn%20Wing%20Box_20pcs.png"
   },
   {
@@ -12429,7 +12522,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.kyochon.com/menu/chicken.asp?code=21",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": false
     },
@@ -12439,13 +12532,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-23",
     "firstDetectedAt": "2026-10-23T00:06:02.455Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-23T00:06:02.455Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Honey%20Corn%20Wing%20Box_16pcs.png"
   },
   {
@@ -12460,7 +12553,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.kyochon.com/menu/chicken.asp?code=21",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": false
     },
@@ -12470,13 +12563,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-23",
     "firstDetectedAt": "2026-10-23T00:06:02.455Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-23T00:06:02.455Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Honey%20Corn%20Single.png"
   },
   {
@@ -12491,7 +12584,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.kyochon.com/menu/chicken.asp?code=21",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": false
     },
@@ -12501,13 +12594,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-23",
     "firstDetectedAt": "2026-10-23T00:06:02.455Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-23T00:06:02.455Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Seasoned-Wedge-Potatoes.png"
   },
   {
@@ -12522,7 +12615,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.kyochon.com/menu/chicken.asp?code=21",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": false
     },
@@ -12532,13 +12625,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-23",
     "firstDetectedAt": "2026-10-23T00:06:02.455Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-23T00:06:02.455Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Half-&-Half-Wedges.png"
   },
   {
@@ -12553,7 +12646,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.bhc.co.kr/menu/22",
-      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "checkedAt": "2026-12-11T11:05:32.767Z",
       "robots": "allowed",
       "explicitNew": true
     },
@@ -12563,13 +12656,13 @@
     "sourceUrl": "https://www.bhc.co.kr/menu/22",
     "sourceType": "official_site",
     "firstDetectedAt": "2026-10-22T00:08:27.316Z",
-    "lastCheckedAt": "2026-12-10T09:56:16.459Z",
+    "lastCheckedAt": "2026-12-11T11:05:32.767Z",
     "description": "bhc 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": true,
     "createdAt": "2026-10-22T00:08:27.316Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20261021_132850_b9890d9b.png"
   },
   {
@@ -12584,7 +12677,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.bhc.co.kr/menu/22",
-      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "checkedAt": "2026-12-11T11:05:32.767Z",
       "robots": "allowed",
       "explicitNew": true
     },
@@ -12594,13 +12687,13 @@
     "sourceUrl": "https://www.bhc.co.kr/menu/22",
     "sourceType": "official_site",
     "firstDetectedAt": "2026-10-22T00:08:27.316Z",
-    "lastCheckedAt": "2026-12-10T09:56:16.459Z",
+    "lastCheckedAt": "2026-12-11T11:05:32.767Z",
     "description": "bhc 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": true,
     "createdAt": "2026-10-22T00:08:27.316Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20261021_132937_f614f8c4.png"
   },
   {
@@ -12615,7 +12708,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.bhc.co.kr/menu/22",
-      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "checkedAt": "2026-12-11T11:05:32.767Z",
       "robots": "allowed",
       "explicitNew": true
     },
@@ -12625,13 +12718,13 @@
     "sourceUrl": "https://www.bhc.co.kr/menu/22",
     "sourceType": "official_site",
     "firstDetectedAt": "2026-10-22T00:08:27.316Z",
-    "lastCheckedAt": "2026-12-10T09:56:16.459Z",
+    "lastCheckedAt": "2026-12-11T11:05:32.767Z",
     "description": "bhc 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": true,
     "createdAt": "2026-10-22T00:08:27.316Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20261021_132257_d08db35a.png"
   },
   {
@@ -12646,7 +12739,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.bhc.co.kr/menu/22",
-      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "checkedAt": "2026-12-11T11:05:32.767Z",
       "robots": "allowed",
       "explicitNew": true
     },
@@ -12656,13 +12749,13 @@
     "sourceUrl": "https://www.bhc.co.kr/menu/22",
     "sourceType": "official_site",
     "firstDetectedAt": "2026-10-22T00:08:27.316Z",
-    "lastCheckedAt": "2026-12-10T09:56:16.459Z",
+    "lastCheckedAt": "2026-12-11T11:05:32.767Z",
     "description": "bhc 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": true,
     "createdAt": "2026-10-22T00:08:27.316Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20261021_132517_825415d1.png"
   },
   {
@@ -12684,10 +12777,10 @@
     "lastCheckedAt": "2026-11-18T03:05:10.537Z",
     "description": "맥도날드 공식 추천 신메뉴 중 최근 30일 내 등록되고 현재 판매 중인 버거",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-22T00:07:45.679Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/10/Corp_PC_VIEW_772x530_%EB%B9%85%EC%95%84%EC%B9%98_EVM.png"
   },
   {
@@ -12702,7 +12795,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://puradakchicken.com/menu/view.asp?idx=248",
-      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "checkedAt": "2026-12-11T11:05:32.767Z",
       "robots": "allowed",
       "explicitNew": true
     },
@@ -12712,13 +12805,13 @@
     "sourceUrl": "https://puradakchicken.com/menu/view.asp?idx=248",
     "sourceType": "official_site",
     "firstDetectedAt": "2026-10-21T00:03:32.969Z",
-    "lastCheckedAt": "2026-12-10T09:56:16.459Z",
+    "lastCheckedAt": "2026-12-11T11:05:32.767Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": true,
     "createdAt": "2026-10-21T00:03:32.969Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400_400]%ED%99%8D%EA%B3%A0%EC%B6%94%EB%A7%88%EC%9A%94_%EB%BC%88.png"
   },
   {
@@ -12733,7 +12826,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://puradakchicken.com/menu/view.asp?idx=249",
-      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "checkedAt": "2026-12-11T11:05:32.767Z",
       "robots": "allowed",
       "explicitNew": true
     },
@@ -12743,13 +12836,13 @@
     "sourceUrl": "https://puradakchicken.com/menu/view.asp?idx=249",
     "sourceType": "official_site",
     "firstDetectedAt": "2026-10-21T00:03:32.969Z",
-    "lastCheckedAt": "2026-12-10T09:56:16.459Z",
+    "lastCheckedAt": "2026-12-11T11:05:32.767Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": true,
     "createdAt": "2026-10-21T00:03:32.969Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400_400]%ED%99%8D%EA%B3%A0%EC%B6%94%EB%A7%88%EC%9A%94_%EC%88%9C(%EB%8B%A4%EB%A6%AC)%EC%82%B4.png"
   },
   {
@@ -12777,10 +12870,10 @@
     "lastCheckedAt": "2026-11-19T02:46:13.644Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-21T00:03:32.969Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400_400]%ED%99%8D%EA%B3%A0%EC%B6%94%EB%A7%88%EC%9A%94_%EC%9C%99%EC%BD%A4%EB%B3%B4.png"
   },
   {
@@ -15302,7 +15395,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1100904",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -15312,13 +15405,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-16",
     "firstDetectedAt": "2026-10-16T15:52:51.270Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/09/07/e160391f-9dda-4d94-a81e-0db7c82f8f2b.png"
   },
   {
@@ -15346,10 +15439,10 @@
     "lastCheckedAt": "2026-10-20T00:32:03.218Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/06/19/cbbd9f10-f6e4-4a60-b141-f78c993b0bdf.png"
   },
   {
@@ -15377,10 +15470,10 @@
     "lastCheckedAt": "2026-11-24T05:27:48.901Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/05/20/ea8f8fca-c784-4795-ab83-cad5bb16ad0b.png"
   },
   {
@@ -15395,7 +15488,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1100905",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -15405,13 +15498,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-16",
     "firstDetectedAt": "2026-10-16T15:52:51.270Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/09/07/a5db9372-c8d1-4d94-8bce-8be2be3c2506.png"
   },
   {
@@ -15426,7 +15519,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1100906",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -15436,13 +15529,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-16",
     "firstDetectedAt": "2026-10-16T15:52:51.270Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/09/07/a6526eec-6344-443a-b0b1-c7f3bbbd9543.png"
   },
   {
@@ -15470,10 +15563,10 @@
     "lastCheckedAt": "2026-10-20T00:32:03.218Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/06/19/d7eaf8a2-0e16-43cf-bd09-74c5e3bb05a4.png"
   },
   {
@@ -15488,7 +15581,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1115481",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -15498,13 +15591,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-16",
     "firstDetectedAt": "2026-10-16T15:52:51.270Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/01/13/e7067ea7-1992-4fae-bb9e-8ab039e5d72e.png"
   },
   {
@@ -15519,7 +15612,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1115484",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -15529,13 +15622,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-16",
     "firstDetectedAt": "2026-10-16T15:52:51.270Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/06/01/db0cc305-f7e3-4feb-a5e3-740ded880c2a.png"
   },
   {
@@ -15550,7 +15643,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1115485",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -15560,13 +15653,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-16",
     "firstDetectedAt": "2026-10-16T15:52:51.270Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-16T15:52:51.270Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/06/01/a1ee1a78-7098-496d-bdf5-bfc1120e6fa4.png"
   },
   {
@@ -15581,7 +15674,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://nenechicken.com/home_menu_detail.asp?no=6144&GUBUN=MENU",
-      "checkedAt": "2026-12-10T09:56:16.459Z",
+      "checkedAt": "2026-12-11T11:05:32.767Z",
       "robots": "allowed",
       "explicitNew": true
     },
@@ -15591,13 +15684,13 @@
     "sourceUrl": "https://nenechicken.com/home_menu_detail.asp?no=6144&GUBUN=MENU",
     "sourceType": "official_site",
     "firstDetectedAt": "2026-10-15T07:59:28.368Z",
-    "lastCheckedAt": "2026-12-10T09:56:16.459Z",
+    "lastCheckedAt": "2026-12-11T11:05:32.767Z",
     "description": "네네치킨 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": true,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://nenechicken.com/images/goods/6144.webp?v=20241011"
   },
   {
@@ -15625,10 +15718,10 @@
     "lastCheckedAt": "2026-10-22T00:08:27.316Z",
     "description": "네네치킨 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://nenechicken.com/images/goods/6195.webp?v=20241011"
   },
   {
@@ -15656,10 +15749,10 @@
     "lastCheckedAt": "2026-10-22T00:08:27.316Z",
     "description": "네네치킨 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://nenechicken.com/images/goods/6196.webp?v=20241011"
   },
   {
@@ -15687,10 +15780,10 @@
     "lastCheckedAt": "2026-10-22T00:08:27.316Z",
     "description": "네네치킨 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://nenechicken.com/images/goods/6197.webp?v=20241011"
   },
   {
@@ -15718,10 +15811,10 @@
     "lastCheckedAt": "2026-10-22T00:08:27.316Z",
     "description": "네네치킨 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://nenechicken.com/images/goods/6198.webp?v=20241011"
   },
   {
@@ -15749,10 +15842,10 @@
     "lastCheckedAt": "2026-10-22T00:08:27.316Z",
     "description": "네네치킨 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://nenechicken.com/images/goods/6199.webp?v=20241011"
   },
   {
@@ -15780,10 +15873,10 @@
     "lastCheckedAt": "2026-11-10T03:45:38.346Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400-400]%EC%94%AC%ED%9B%84%EB%9D%BC%EC%9D%B4%EB%93%9C_%EC%BF%BC%ED%84%B0%EB%A0%88%EA%B7%B8.png"
   },
   {
@@ -15811,10 +15904,10 @@
     "lastCheckedAt": "2026-11-10T03:45:38.346Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400-400]%EB%A7%88%EB%B6%88%EB%A1%9C_%EC%BF%BC%ED%84%B0%EB%A0%88%EA%B7%B8.png"
   },
   {
@@ -15842,10 +15935,10 @@
     "lastCheckedAt": "2026-11-10T03:45:38.346Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400-400]%EB%A7%88%EB%A7%88%EC%B9%98_%EC%BF%BC%ED%84%B0%EB%A0%88%EA%B7%B8.png"
   },
   {
@@ -15873,10 +15966,10 @@
     "lastCheckedAt": "2026-11-10T03:45:38.346Z",
     "description": "푸라닭 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://puradakchicken.com/upload/menu/[400-400]_%EB%A7%88%EB%A7%88%EC%B9%98_%EB%BC%88.png"
   },
   {
@@ -15904,10 +15997,10 @@
     "lastCheckedAt": "2026-10-21T00:03:32.969Z",
     "description": "bhc 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20260709_093529_a4ebde1d.png"
   },
   {
@@ -15935,10 +16028,10 @@
     "lastCheckedAt": "2026-10-21T00:03:32.969Z",
     "description": "bhc 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20260709_094812_972093bd.png"
   },
   {
@@ -15966,10 +16059,10 @@
     "lastCheckedAt": "2026-10-21T00:03:32.969Z",
     "description": "bhc 공식 상품의 NEW 표시 확인. 실제 출시일·현재 판매 여부 검수 필요",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:56:16.459Z",
+    "availabilityCheckedAt": "2026-12-11T11:05:32.767Z",
     "isActive": false,
     "createdAt": "2026-10-15T07:59:28.368Z",
-    "updatedAt": "2026-12-10T09:56:16.459Z",
+    "updatedAt": "2026-12-11T11:05:32.767Z",
     "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20260923_094355_a5378c56.png"
   },
   {
@@ -16016,7 +16109,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.burgerking.co.kr/menu/detail/1100938",
-      "checkedAt": "2026-12-10T09:55:19.976Z",
+      "checkedAt": "2026-12-11T11:04:39.575Z",
       "robots": "not_provided",
       "explicitNew": true
     },
@@ -16026,13 +16119,13 @@
     "sourceType": "official_site",
     "releaseDate": "2026-10-13",
     "firstDetectedAt": "2026-10-14T00:30:10.703Z",
-    "lastCheckedAt": "2026-12-10T09:55:19.976Z",
+    "lastCheckedAt": "2026-12-11T11:04:39.575Z",
     "description": "버거킹 공식 메뉴의 NEW 배지에서 확인된 단품 버거",
     "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": true,
     "createdAt": "2026-10-14T00:30:10.703Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/10/13/cb8a79e9-8506-4ce9-bcc3-a5c476291591.png"
   },
   {
@@ -18459,7 +18552,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://news.pulmuone.co.kr/pulmuone/newsroom/viewNewsroom.do?menu=dataroom&id=3954",
-      "checkedAt": "2026-12-08T07:16:04.537Z",
+      "checkedAt": "2026-12-11T11:06:00.899Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "특등급 국산콩 두유 서리태",
@@ -18471,13 +18564,13 @@
     "sourceType": "press_release",
     "releaseDate": "2026-10-12",
     "firstDetectedAt": "2026-10-13T02:42:08.639Z",
-    "lastCheckedAt": "2026-12-08T07:16:04.537Z",
+    "lastCheckedAt": "2026-12-11T11:06:00.899Z",
     "description": "풀무원 공식 발표에서 확인된 특등급 국산콩 두유 서리태 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-11-15T01:14:16.790Z",
     "isActive": true,
     "createdAt": "2026-10-13T02:42:08.639Z",
-    "updatedAt": "2026-12-08T07:16:04.537Z"
+    "updatedAt": "2026-12-11T11:06:00.899Z"
   },
   {
     "id": "kyochon-41577",
@@ -18505,10 +18598,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Honey%20Garlic%20Wing%20Combo(3).png"
   },
   {
@@ -18537,10 +18630,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Mala%20Red%20Wing%20Combo.png"
   },
   {
@@ -18569,10 +18662,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Soy%20Sauce%20Wing%20Combo.png"
   },
   {
@@ -18601,10 +18694,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Red%20Wing%20Combo.png"
   },
   {
@@ -18633,10 +18726,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Soy%20&%20Red%20Wing%20Combo.png"
   },
   {
@@ -18665,10 +18758,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Mala%20Red%20&%20Honey%20Garlic%20Combo.png"
   },
   {
@@ -18697,10 +18790,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Red%20&%20Honey%20Garlic%20Combo.png"
   },
   {
@@ -18729,10 +18822,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Soy%20&%20Honey%20Garlic%20Combo.png"
   },
   {
@@ -18761,10 +18854,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Soy%20&%20Mala%20Red%20Combo.png"
   },
   {
@@ -18793,10 +18886,10 @@
     "lastCheckedAt": "2026-10-21T00:02:53.890Z",
     "description": "교촌치킨 공식 신메뉴 탭(code=21)에 등록된 상품 확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Red%20&%20Mala%20Red%20Combo.png"
   },
   {
@@ -18824,10 +18917,10 @@
     "lastCheckedAt": "2026-10-22T00:07:45.679Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_hg_whole.png"
   },
   {
@@ -18855,10 +18948,10 @@
     "lastCheckedAt": "2026-10-22T00:07:45.679Z",
     "description": "교촌치킨 공식 메뉴 확인 · 신메뉴 근거 미확인",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-08T08:22:10.103Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_mala.png"
   },
   {
@@ -19056,7 +19149,7 @@
     "subCategory": "피자",
     "productType": "new",
     "detectionKind": "initial",
-    "newStatus": "active",
+    "newStatus": "removed",
     "reviewEvidence": {
       "sourceUrl": "https://web.dominos.co.kr/goods/detail?dsp_ctgr=C0101&code_01=RPZ424SL",
       "checkedAt": "2026-12-10T09:55:19.976Z",
@@ -19071,11 +19164,11 @@
     "firstDetectedAt": "2026-10-07T06:25:00.592Z",
     "lastCheckedAt": "2026-12-10T09:55:19.976Z",
     "description": "도미노피자 공식 피자 메뉴의 NEW 배지에서 확인된 상품",
-    "availabilityStatus": "on_sale",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
-    "isActive": true,
+    "availabilityStatus": "unknown",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
+    "isActive": false,
     "createdAt": "2026-10-07T06:25:00.592Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "imageUrl": "https://cdn.dominos.co.kr/admin/upload/goods/20260922_0qUG2aeW.jpg"
   },
   {
@@ -43118,10 +43211,10 @@
     "lastCheckedAt": "2026-10-14T00:30:10.703Z",
     "description": "맥도날드 공식 추천 신메뉴 중 최근 30일 내 등록되고 현재 판매 중인 버거",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-07T07:15:30.237Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "detectionKind": "initial",
     "newStatus": "removed",
     "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/09/Corp_PC_VIEW_772x530_%EA%B3%A0%EC%B6%94%EC%9E%A5%EB%B2%84%ED%84%B0_%EB%A7%A5%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%BC_EVM.png"
@@ -43143,10 +43236,10 @@
     "lastCheckedAt": "2026-10-14T00:30:10.703Z",
     "description": "맥도날드 공식 추천 신메뉴 중 최근 30일 내 등록되고 현재 판매 중인 버거",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-07T07:15:30.237Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "detectionKind": "initial",
     "newStatus": "removed",
     "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/09/Corp_PC_VIEW_772x530_%EA%B3%A0%EC%B6%94%EC%9E%A5%EB%B2%84%ED%84%B0_%EB%A7%A5%EC%8A%A4%ED%8C%8C%EC%9D%B4%EC%8B%9C_EVM.png"
@@ -43348,7 +43441,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://news.pulmuone.co.kr/pulmuone/newsroom/viewNewsroom.do?menu=dataroom&id=3936",
-      "checkedAt": "2026-12-08T07:16:05.143Z",
+      "checkedAt": "2026-12-11T11:06:01.819Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "식감혁신 본격 떡볶이",
@@ -43360,13 +43453,13 @@
     "sourceType": "press_release",
     "releaseDate": "2026-09-15",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-08T07:16:05.143Z",
+    "lastCheckedAt": "2026-12-11T11:06:01.819Z",
     "description": "풀무원 공식 발표에서 확인된 식감혁신 본격 떡볶이 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-10-25T23:29:45.388Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-08T07:16:05.143Z"
+    "updatedAt": "2026-12-11T11:06:01.819Z"
   },
   {
     "id": "momstouch-306",
@@ -43540,10 +43633,10 @@
     "lastCheckedAt": "2026-10-07T07:16:15.225Z",
     "description": "KFC 공식 신제품 행사에서 최근 30일 내 출시되고 현재 판매 중으로 확인된 메뉴",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-07T07:15:30.237Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "detectionKind": "initial",
     "newStatus": "removed",
     "imageUrl": "https://www.kfckorea.com/nas/event/2026/09/03/GRXAW7pW74F4.png"
@@ -43565,10 +43658,10 @@
     "lastCheckedAt": "2026-10-07T07:16:15.225Z",
     "description": "KFC 공식 신제품 행사에서 최근 30일 내 출시되고 현재 판매 중으로 확인된 메뉴",
     "availabilityStatus": "unknown",
-    "availabilityCheckedAt": "2026-12-10T09:55:19.976Z",
+    "availabilityCheckedAt": "2026-12-11T11:04:39.575Z",
     "isActive": false,
     "createdAt": "2026-10-07T07:15:30.237Z",
-    "updatedAt": "2026-12-10T09:55:19.976Z",
+    "updatedAt": "2026-12-11T11:04:39.575Z",
     "detectionKind": "initial",
     "newStatus": "removed",
     "imageUrl": "https://www.kfckorea.com/nas/event/2026/09/03/GRXAW7pW74F4.png"
@@ -43584,7 +43677,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.orionworld.com/board/view/87?boardno=1423",
-      "checkedAt": "2026-12-10T09:56:58.222Z",
+      "checkedAt": "2026-12-11T11:06:12.731Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "포카칩 황치즈맛",
@@ -43596,13 +43689,13 @@
     "sourceType": "press_release",
     "releaseDate": "2026-09-03",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-10T09:56:58.222Z",
+    "lastCheckedAt": "2026-12-11T11:06:12.731Z",
     "description": "오리온 공식 발표에서 확인된 포카칩 황치즈맛 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-11-23T01:56:59.386Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-10T09:56:58.222Z"
+    "updatedAt": "2026-12-11T11:06:12.731Z"
   },
   {
     "id": "pulmuone-3925",
@@ -43616,17 +43709,17 @@
     "sourceType": "press_release",
     "releaseDate": "2026-09-03",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-08T07:16:02.806Z",
+    "lastCheckedAt": "2026-12-11T11:05:59.126Z",
     "description": "풀무원 공식 발표에서 확인된 생만두 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-10-15T00:02:02.298Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-08T07:16:02.806Z",
+    "updatedAt": "2026-12-11T11:05:59.126Z",
     "detectionKind": "initial",
     "reviewEvidence": {
       "sourceUrl": "https://news.pulmuone.co.kr/pulmuone/newsroom/viewNewsroom.do?menu=dataroom&id=3925",
-      "checkedAt": "2026-12-08T07:16:02.806Z",
+      "checkedAt": "2026-12-11T11:05:59.126Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "생만두",
@@ -43645,7 +43738,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.maeil.com/news/press_view.jsp?idx=8",
-      "checkedAt": "2026-12-10T09:56:44.937Z",
+      "checkedAt": "2026-12-11T11:06:04.082Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "어메이징 오트 말차",
@@ -43658,13 +43751,13 @@
     "sourceType": "press_release",
     "releaseDate": "2026-08-31",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-10T09:56:44.937Z",
+    "lastCheckedAt": "2026-12-11T11:06:04.082Z",
     "description": "매일유업 공식 발표에서 확인된 어메이징 오트 말차 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-12-07T02:49:01.346Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-10T09:56:44.937Z"
+    "updatedAt": "2026-12-11T11:06:04.082Z"
   },
   {
     "id": "samyang-1361",
@@ -43710,17 +43803,17 @@
     "sourceType": "press_release",
     "releaseDate": "2026-08-28",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-08T07:16:05.925Z",
+    "lastCheckedAt": "2026-12-11T11:06:02.773Z",
     "description": "풀무원 공식 발표에서 확인된 콩나물국 요리키트 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-10-12T00:42:51.754Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-08T07:16:05.925Z",
+    "updatedAt": "2026-12-11T11:06:02.773Z",
     "detectionKind": "initial",
     "reviewEvidence": {
       "sourceUrl": "https://news.pulmuone.co.kr/pulmuone/newsroom/viewNewsroom.do?menu=dataroom&id=3921",
-      "checkedAt": "2026-12-08T07:16:05.925Z",
+      "checkedAt": "2026-12-11T11:06:02.773Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "콩나물국 요리키트",
@@ -43741,17 +43834,17 @@
     "sourceType": "press_release",
     "releaseDate": "2026-08-27",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-10T09:57:02.198Z",
+    "lastCheckedAt": "2026-12-11T11:06:14.972Z",
     "description": "빙그레 공식 발표에서 확인된 식후관리 워터 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-10-15T00:02:02.298Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-10T09:57:02.198Z",
+    "updatedAt": "2026-12-11T11:06:14.972Z",
     "detectionKind": "initial",
     "reviewEvidence": {
       "sourceUrl": "https://www.bing.co.kr/news/news_announced_view?anno_idx=359",
-      "checkedAt": "2026-12-10T09:57:02.198Z",
+      "checkedAt": "2026-12-11T11:06:14.972Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "식후관리 워터",
@@ -43770,7 +43863,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.orionworld.com/board/view/87?boardno=1420",
-      "checkedAt": "2026-12-10T09:57:03.475Z",
+      "checkedAt": "2026-12-11T11:06:15.938Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "마켓오네이처 오!그래놀라 미쯔 스모어",
@@ -43782,13 +43875,13 @@
     "sourceType": "press_release",
     "releaseDate": "2026-08-18",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-10T09:57:03.475Z",
+    "lastCheckedAt": "2026-12-11T11:06:15.938Z",
     "description": "오리온 공식 발표에서 확인된 마켓오네이처 오!그래놀라 미쯔 스모어 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-11-11T01:25:33.710Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-10T09:57:03.475Z"
+    "updatedAt": "2026-12-11T11:06:15.938Z"
   },
   {
     "id": "maeil-7",
@@ -43801,7 +43894,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.maeil.com/news/press_view.jsp?idx=7",
-      "checkedAt": "2026-12-10T09:56:45.559Z",
+      "checkedAt": "2026-12-11T11:06:04.602Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "상하목장 콩물두유",
@@ -43814,13 +43907,13 @@
     "sourceType": "press_release",
     "releaseDate": "2026-08-04",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-10T09:56:45.559Z",
+    "lastCheckedAt": "2026-12-11T11:06:04.602Z",
     "description": "매일유업 공식 발표에서 확인된 상하목장 콩물두유 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-12-03T21:08:37.462Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-10T09:56:45.559Z"
+    "updatedAt": "2026-12-11T11:06:04.602Z"
   },
   {
     "id": "orion-1413",
@@ -43834,17 +43927,17 @@
     "sourceType": "press_release",
     "releaseDate": "2026-07-14",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-10T09:57:02.497Z",
+    "lastCheckedAt": "2026-12-11T11:06:15.242Z",
     "description": "오리온 공식 발표에서 확인된 마켓오네이처 오!그래놀라 저당 카카오 신상품",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-10T09:57:02.497Z",
+    "updatedAt": "2026-12-11T11:06:15.242Z",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-10-06T01:45:35.792Z",
     "detectionKind": "initial",
     "reviewEvidence": {
       "sourceUrl": "https://www.orionworld.com/board/view/87?boardno=1413",
-      "checkedAt": "2026-12-10T09:57:02.497Z",
+      "checkedAt": "2026-12-11T11:06:15.242Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "마켓오네이처 오!그래놀라 저당 카카오",
@@ -43863,7 +43956,7 @@
     "newStatus": "active",
     "reviewEvidence": {
       "sourceUrl": "https://www.maeil.com/news/press_view.jsp?idx=3",
-      "checkedAt": "2026-12-10T09:56:59.372Z",
+      "checkedAt": "2026-12-11T11:06:13.505Z",
       "robots": "allowed",
       "officialLaunchAnnouncement": true,
       "announcementProductName": "퓨어틴(PURETEIN)",
@@ -43875,13 +43968,13 @@
     "sourceType": "press_release",
     "releaseDate": "2026-07-13",
     "firstDetectedAt": "2026-10-02T04:58:41.210Z",
-    "lastCheckedAt": "2026-12-10T09:56:59.372Z",
+    "lastCheckedAt": "2026-12-11T11:06:13.505Z",
     "description": "매일유업 공식 발표에서 확인된 퓨어틴(PURETEIN) 신상품",
     "availabilityStatus": "on_sale",
     "availabilityCheckedAt": "2026-11-09T01:10:25.274Z",
     "isActive": true,
     "createdAt": "2026-10-02T04:58:41.210Z",
-    "updatedAt": "2026-12-10T09:56:59.372Z"
+    "updatedAt": "2026-12-11T11:06:13.505Z"
   },
   {
     "id": "samyang-1349",

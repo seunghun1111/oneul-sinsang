@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-17T01:57:11.275Z",
+  "checkedAt": "2026-12-18T00:57:40.977Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
-    "allowed": 42,
-    "failed": 16,
+    "allowed": 40,
+    "failed": 18,
     "not_provided": 5,
     "blocked": 1
   },
@@ -314,16 +314,16 @@
     {
       "brand": "커피빈코리아",
       "url": "https://www.coffeebeankorea.com/menu/list.asp?category=13",
-      "status": "allowed",
-      "reason": "",
-      "policyHttpStatus": 200
+      "status": "failed",
+      "reason": "TLS 인증서 검증 실패",
+      "failureKind": "tls"
     },
     {
       "brand": "커피빈코리아",
       "url": "https://www.coffeebeankorea.com/product/list.asp",
-      "status": "allowed",
-      "reason": "",
-      "policyHttpStatus": 200
+      "status": "failed",
+      "reason": "TLS 인증서 검증 실패",
+      "failureKind": "tls"
     },
     {
       "brand": "컴포즈커피",
@@ -336,8 +336,8 @@
       "brand": "탐앤탐스",
       "url": "https://www.tomntoms.com/menu/menu.html",
       "status": "failed",
-      "reason": "TLS 인증서 검증 실패",
-      "failureKind": "tls"
+      "reason": "정책 연결 실패",
+      "failureKind": "connection"
     },
     {
       "brand": "테라로사",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T00:57:40.977Z",
+  "checkedAt": "2026-12-19T00:53:17.203Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
@@ -336,8 +336,8 @@
       "brand": "탐앤탐스",
       "url": "https://www.tomntoms.com/menu/menu.html",
       "status": "failed",
-      "reason": "정책 연결 실패",
-      "failureKind": "connection"
+      "reason": "TLS 인증서 검증 실패",
+      "failureKind": "tls"
     },
     {
       "brand": "테라로사",

@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-20T00:01:28.512Z",
+  "checkedAt": "2026-12-21T00:40:16.818Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
-    "allowed": 40,
-    "failed": 18,
+    "allowed": 43,
+    "failed": 15,
     "not_provided": 5,
     "blocked": 1
   },
@@ -177,9 +177,9 @@
       "brand": "삼양식품",
       "url": "https://samyangfoods.com/kor/publicity/press/list.do?searchCateCd=035002&pageUnit=20",
       "method": "GET",
-      "status": "failed",
-      "reason": "정책 HTTP 301",
-      "policyHttpStatus": 301
+      "status": "allowed",
+      "reason": "",
+      "policyHttpStatus": 200
     },
     {
       "brand": "세븐일레븐",
@@ -314,16 +314,16 @@
     {
       "brand": "커피빈코리아",
       "url": "https://www.coffeebeankorea.com/menu/list.asp?category=13",
-      "status": "failed",
-      "reason": "TLS 인증서 검증 실패",
-      "failureKind": "tls"
+      "status": "allowed",
+      "reason": "",
+      "policyHttpStatus": 200
     },
     {
       "brand": "커피빈코리아",
       "url": "https://www.coffeebeankorea.com/product/list.asp",
-      "status": "failed",
-      "reason": "TLS 인증서 검증 실패",
-      "failureKind": "tls"
+      "status": "allowed",
+      "reason": "",
+      "policyHttpStatus": 200
     },
     {
       "brand": "컴포즈커피",

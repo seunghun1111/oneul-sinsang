@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-23T01:39:57.277Z",
+  "checkedAt": "2026-12-24T01:47:15.637Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
-    "allowed": 42,
-    "failed": 16,
+    "allowed": 40,
+    "failed": 18,
     "not_provided": 5,
     "blocked": 1
   },
@@ -42,9 +42,9 @@
     {
       "brand": "나뚜루",
       "url": "https://www.lottesweetmall.com/product/list_ice.html?cate_no=344&sort_method=5",
-      "status": "allowed",
-      "reason": "",
-      "policyHttpStatus": 200
+      "status": "failed",
+      "reason": "정책 HTTP 403",
+      "policyHttpStatus": 403
     },
     {
       "brand": "네네치킨",
@@ -79,9 +79,9 @@
     {
       "brand": "롯데웰푸드",
       "url": "https://www.lottesweetmall.com/product/list_ice.html?cate_no=343&sort_method=5",
-      "status": "allowed",
-      "reason": "",
-      "policyHttpStatus": 200
+      "status": "failed",
+      "reason": "정책 HTTP 403",
+      "policyHttpStatus": 403
     },
     {
       "brand": "맘스터치",

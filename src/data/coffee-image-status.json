@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T01:44:52.891Z",
+  "checkedAt": "2026-12-25T01:36:01.969Z",
   "results": [
     {
       "brand": "빽다방",
@@ -11,32 +11,28 @@
     {
       "brand": "이디야커피",
       "status": "checked",
-      "matched": 14,
+      "matched": 6,
       "updated": 0,
       "unresolved": [
         {
           "id": "coffee-ediya-88167305caa1",
           "name": "(L) HOT 바닐라빈 딥라떼",
-          "reason": "ambiguous_images",
-          "candidateCount": 2
+          "reason": "not_found"
         },
         {
           "id": "coffee-ediya-83cfbf8de5ef",
           "name": "(EX) HOT 바닐라빈 딥라떼",
-          "reason": "ambiguous_images",
-          "candidateCount": 2
+          "reason": "not_found"
         },
         {
           "id": "coffee-ediya-1c1268aebc16",
           "name": "(L) ICED 바닐라빈 딥라떼",
-          "reason": "ambiguous_images",
-          "candidateCount": 2
+          "reason": "not_found"
         },
         {
           "id": "coffee-ediya-7e90a983d998",
           "name": "(EX) ICED 바닐라빈 딥라떼",
-          "reason": "ambiguous_images",
-          "candidateCount": 2
+          "reason": "not_found"
         }
       ]
     },

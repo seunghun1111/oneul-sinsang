@@ -6,14 +6,13 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     steps:
-      - name: Check newsroom robots and official Pascucci RSS
+      - name: Check LOTTE official blog endpoints
         run: |
-          for path in 'robots.txt' 'tag/%ED%8C%8C%EC%8A%A4%EC%BF%A0%EC%B0%8C/feed/'; do
+          for path in robots.txt feed/ 50573; do
             echo "Checking $path"
-            curl -sS --max-time 12 -A 'OneulSinsang/1.0 (+non-commercial product index)' -o response -w 'HTTP %{http_code} %{content_type}\n' "https://www.smdnewsroom.co.kr/$path" || continue
-            if [[ "$path" == robots.txt ]]; then
-              awk 'tolower($1) ~ /^(user-agent:|allow:|disallow:)$/ {print}' response
-            else
-              python3 -c 'import xml.etree.ElementTree as E; r=E.parse("response").getroot(); print("root:",r.tag,"items:",len(r.findall("./channel/item")))' || true
-            fi
+            curl -sS --max-time 10 -A 'OneulSinsang/1.0 (+non-commercial product index)' -o response -w 'HTTP %{http_code} %{content_type}\n' "https://blog.lotte.co.kr/$path" || continue
+            case "$path" in
+              robots.txt) awk 'tolower($1) ~ /^(user-agent:|allow:|disallow:)$/ {print}' response;;
+              feed/) python3 -c 'import xml.etree.ElementTree as E; r=E.parse("response").getroot(); print("root:",r.tag,"items:",len(r.findall("./channel/item")))' || true;;
+            esac
           done

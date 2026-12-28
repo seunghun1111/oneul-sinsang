@@ -6,13 +6,34 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     steps:
-      - name: Check LOTTE official blog endpoints
+      - name: Check Nongshim robots and two public newsroom pages
         run: |
-          for path in robots.txt feed/ 50573; do
-            echo "Checking $path"
-            curl -sS --max-time 10 -A 'OneulSinsang/1.0 (+non-commercial product index)' -o response -w 'HTTP %{http_code} %{content_type}\n' "https://blog.lotte.co.kr/$path" || continue
-            case "$path" in
-              robots.txt) awk 'tolower($1) ~ /^(user-agent:|allow:|disallow:)$/ {print}' response;;
-              feed/) python3 -c 'import xml.etree.ElementTree as E; r=E.parse("response").getroot(); print("root:",r.tag,"items:",len(r.findall("./channel/item")))' || true;;
-            esac
-          done
+          python3 - <<'PY'
+          import urllib.request as u
+          import urllib.robotparser as rp
+          origin='https://www.nongshim.com'
+          agent='OneulSinsang/1.0 (+non-commercial product index)'
+          class NoRedirect(u.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          opener=u.build_opener(NoRedirect())
+          def get(path):
+              try:
+                  with opener.open(u.Request(origin+path,headers={'User-Agent':agent}),timeout=12) as r:
+                      print(path,r.status,r.headers.get_content_type(),flush=True)
+                      return r.headers.get_content_type(),r.read(250000)
+              except Exception as e:
+                  print(path,type(e).__name__,str(e),flush=True)
+                  return '',b''
+          mime, body=get('/robots.txt')
+          if mime != 'text/plain' or b'user-agent:' not in body.lower() or b'<html' in body.lower():
+              raise SystemExit('robots policy unverified; article requests skipped')
+          policy=rp.RobotFileParser()
+          policy.parse(body.decode('utf-8-sig').splitlines())
+          for path,expected in [('/newsroom/news/list?category=product&page=1','닭다리너겟'),('/newsroom/news/view?id=242','닭다리너겟')]:
+              allowed=policy.can_fetch(agent,origin+path)
+              print('robots',path,'allowed',allowed,flush=True)
+              if allowed:
+                  mime, body=get(path)
+                  print('found expected content',expected.encode() in body,flush=True)
+          PY

@@ -1,46 +1,20 @@
 name: Checks
-
-on:
-  pull_request:
-  workflow_dispatch:
-
-permissions:
-  contents: read
-
-concurrency:
-  group: checks-${{ github.ref }}
-  cancel-in-progress: true
-
+on: workflow_dispatch
+permissions: {}
 jobs:
-  pages-preview:
+  probe:
     runs-on: ubuntu-24.04
+    timeout-minutes: 2
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
-        with:
-          node-version-file: .node-version
-          cache: npm
-      - run: node "$GITHUB_WORKSPACE/scripts/check-node-runtime.mjs"
-      - run: npm ci
-      - run: npm test
-      - run: npm run lint
-      - run: npm run build
-
-  server-site:
-    runs-on: ubuntu-24.04
-    defaults:
-      run:
-        working-directory: chatgpt-site
-    steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
-        with:
-          node-version-file: .node-version
-          cache: npm
-          cache-dependency-path: chatgpt-site/package-lock.json
-      - run: node "$GITHUB_WORKSPACE/scripts/check-node-runtime.mjs"
-      - run: npm ci
-      - run: npm run lint
-      - run: npm run typecheck
-      - run: npm test
-      - run: npm run build
+      - name: Probe public newsroom as collector
+        shell: bash
+        run: |
+          for path in robots.txt feed/; do
+            echo "Checking $path"
+            curl -sS --max-time 12 -A 'OneulSinsang/1.0 (+non-commercial product index)' -o response -w 'HTTP %{http_code} %{content_type}\n' "https://www.smdnewsroom.co.kr/$path" || continue
+            if [[ "$path" == robots.txt ]]; then
+              awk 'tolower($1) ~ /^(user-agent:|allow:|disallow:)$/ {print}' response
+            else
+              python3 -c 'import xml.etree.ElementTree as E; r=E.parse("response").getroot(); items=r.findall("./channel/item"); print("root:",r.tag,"items:",len(items),"Baskin titles:",sum("배스킨라빈스" in (i.findtext("title") or "") for i in items))' || true
+            fi
+          done

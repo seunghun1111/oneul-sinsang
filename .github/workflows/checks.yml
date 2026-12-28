@@ -6,34 +6,38 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     steps:
-      - name: Check Nongshim robots and two public newsroom pages
+      - name: Verify robots and official press listings
         run: |
           python3 - <<'PY'
           import urllib.request as u
           import urllib.robotparser as rp
-          origin='https://www.nongshim.com'
           agent='OneulSinsang/1.0 (+non-commercial product index)'
           class NoRedirect(u.HTTPRedirectHandler):
-              def redirect_request(self, *args, **kwargs):
+              def redirect_request(self,*args,**kwargs):
                   return None
           opener=u.build_opener(NoRedirect())
-          def get(path):
+          def get(url):
               try:
-                  with opener.open(u.Request(origin+path,headers={'User-Agent':agent}),timeout=12) as r:
-                      print(path,r.status,r.headers.get_content_type(),flush=True)
-                      return r.headers.get_content_type(),r.read(250000)
+                  with opener.open(u.Request(url,headers={'User-Agent':agent}),timeout=10) as r:
+                      mime=r.headers.get_content_type()
+                      body=r.read(350000)
+                      print(url,r.status,mime,len(body),'news markers',any(s.encode() in body for s in ('보도자료','공지사항','신제품')),flush=True)
+                      return mime,body
               except Exception as e:
-                  print(path,type(e).__name__,str(e),flush=True)
+                  print(url,type(e).__name__,str(e),flush=True)
                   return '',b''
-          mime, body=get('/robots.txt')
-          if mime != 'text/plain' or b'user-agent:' not in body.lower() or b'<html' in body.lower():
-              raise SystemExit('robots policy unverified; article requests skipped')
-          policy=rp.RobotFileParser()
-          policy.parse(body.decode('utf-8-sig').splitlines())
-          for path,expected in [('/newsroom/news/list?category=product&page=1','닭다리너겟'),('/newsroom/news/view?id=242','닭다리너겟')]:
+          for origin,path in [('https://www.dongwonfnb.com','/services/Customer/News/News_List'),('https://company.namyangi.com','/ko/promotion/board/report/list')]:
+              mime,body=get(origin+'/robots.txt')
+              if mime!='text/plain' or b'user-agent:' not in body.lower() or b'<html' in body.lower():
+                  print(origin,'robots unverified; skipping listing')
+                  continue
+              policy=rp.RobotFileParser()
+              lines=body.decode('utf-8-sig',errors='replace').splitlines()
+              for line in lines:
+                  if line.lower().startswith(('user-agent:','allow:','disallow:')):
+                      print(line,flush=True)
+              policy.parse(lines)
               allowed=policy.can_fetch(agent,origin+path)
-              print('robots',path,'allowed',allowed,flush=True)
-              if allowed:
-                  mime, body=get(path)
-                  print('found expected content',expected.encode() in body,flush=True)
+              print(origin,'robots allowed:',allowed,flush=True)
+              if allowed: get(origin+path)
           PY

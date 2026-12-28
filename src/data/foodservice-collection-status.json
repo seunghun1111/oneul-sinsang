@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T01:01:11.257Z",
+  "checkedAt": "2026-12-28T01:31:05.363Z",
   "results": [
     {
       "brand": "롯데리아",
@@ -16,11 +16,9 @@
     },
     {
       "brand": "맥도날드",
-      "status": "failed",
-      "newCount": 0,
-      "attempts": 1,
-      "reasonCode": "unexpected_empty",
-      "failureSince": "2026-12-24T01:44:11.015Z"
+      "status": "success",
+      "newCount": 2,
+      "attempts": 1
     },
     {
       "brand": "버거킹",

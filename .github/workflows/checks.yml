@@ -6,15 +6,14 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     steps:
-      - name: Probe public newsroom as collector
-        shell: bash
+      - name: Check newsroom robots and official Pascucci RSS
         run: |
-          for path in robots.txt feed/; do
+          for path in 'robots.txt' 'tag/%ED%8C%8C%EC%8A%A4%EC%BF%A0%EC%B0%8C/feed/'; do
             echo "Checking $path"
             curl -sS --max-time 12 -A 'OneulSinsang/1.0 (+non-commercial product index)' -o response -w 'HTTP %{http_code} %{content_type}\n' "https://www.smdnewsroom.co.kr/$path" || continue
             if [[ "$path" == robots.txt ]]; then
               awk 'tolower($1) ~ /^(user-agent:|allow:|disallow:)$/ {print}' response
             else
-              python3 -c 'import xml.etree.ElementTree as E; r=E.parse("response").getroot(); items=r.findall("./channel/item"); print("root:",r.tag,"items:",len(items),"Baskin titles:",sum("배스킨라빈스" in (i.findtext("title") or "") for i in items))' || true
+              python3 -c 'import xml.etree.ElementTree as E; r=E.parse("response").getroot(); print("root:",r.tag,"items:",len(r.findall("./channel/item")))' || true
             fi
           done

@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2027-01-01T02:04:28.810Z",
+  "checkedAt": "2027-01-02T02:12:55.620Z",
   "scope": "수집 진입경로 정책 확인만 수행. 상품 요청·수집·검수·알림 없음",
   "brands": 47,
   "totals": {
-    "allowed": 40,
+    "allowed": 44,
     "failed": 14,
-    "not_provided": 9,
+    "not_provided": 5,
     "blocked": 1
   },
   "results": [
@@ -220,30 +220,30 @@
     {
       "brand": "아티제",
       "url": "https://www.cafeartisee.com/menu/bakery/",
-      "status": "not_provided",
+      "status": "allowed",
       "reason": "",
-      "policyHttpStatus": 404
+      "policyHttpStatus": 200
     },
     {
       "brand": "아티제",
       "url": "https://www.cafeartisee.com/menu/beverage/",
-      "status": "not_provided",
+      "status": "allowed",
       "reason": "",
-      "policyHttpStatus": 404
+      "policyHttpStatus": 200
     },
     {
       "brand": "아티제",
       "url": "https://www.cafeartisee.com/menu/dessert/",
-      "status": "not_provided",
+      "status": "allowed",
       "reason": "",
-      "policyHttpStatus": 404
+      "policyHttpStatus": 200
     },
     {
       "brand": "아티제",
       "url": "https://www.cafeartisee.com/menu/retail/",
-      "status": "not_provided",
+      "status": "allowed",
       "reason": "",
-      "policyHttpStatus": 404
+      "policyHttpStatus": 200
     },
     {
       "brand": "엔제리너스",
